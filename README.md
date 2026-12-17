@@ -5,7 +5,8 @@ Application web statique installable (PWA), prête à être publiée sur GitHub 
 ## Modes disponibles
 
 - **Trame** : peins la bande où tu veux voir les points, puis ajuste la taille, l’espacement et les tons. Les points restent dans cette zone, avec des reflets qui reprennent la lumière de la photo. Utilise la gomme pour corriger le masque.
-- **Gommettes** : 3 ou 4 gommettes PNG vert citron texturées comme du papier, avec taille, nombre et écartement réglables. Le fichier `gommette.png` est l’asset transparent utilisé dans l’app.
+- **Couleur +** : applique #BBFF00 sur les hautes lumières selon un seuil et une transition réglables, comme le mode « Couleur plus foncée » décrit.
+- **Gommettes** : 3 ou 4 gommettes PNG vert citron texturées comme du papier, dispersées sans grille et parfois avec un coin plié. Taille et écartement réglables. Le fichier `gommette.png` est l’asset transparent utilisé dans l’app.
 
 ## Publier sur GitHub Pages
 
